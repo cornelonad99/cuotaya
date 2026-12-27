@@ -19,3 +19,12 @@
 - Valores com separador de milhar enquanto se digita.
 - Sem zoom e sem deslocamento lateral.
 - Tudo o que for retirado do app entra em ITENS-RETIRADOS.md, com o código para recolocar.
+
+## Regras de trabalho
+- Antes de mudar qualquer coisa, ler CLAUDE.md, README.md e ITENS-RETIRADOS.md e resumir o que entendeu.
+- Falar com o dono em português; a interface do app continua em espanhol.
+- HTML, CSS e JavaScript puro, sem build.
+- O Netlify publica este repositório em https://cuotaya-ecmu.netlify.app.
+- Os dados ficam no navegador (localStorage). O dono não quer login.
+- Não mudar o formato dos dados salvos, para não perder cadastros numa atualização.
+- Nunca colocar dados de clientes, senhas ou chaves no repositório.
