@@ -143,3 +143,7 @@ body{overflow-x:hidden;overscroll-behavior:none}
 .fold.closed>:first-child::after{content:"▸"}.fold.closed>:not(:first-child){display:none!important}.fold.closed>:first-child{margin-bottom:0!important}
 .card.fold.closed{padding-top:14px;padding-bottom:14px}
 #wn{margin-top:12px}
+/* Pantalla bloqueada: nada de lo que queda detrás se ve ni recibe el teclado */
+.locked #side,.locked #main,.locked #modal,.locked #fab{visibility:hidden}
+/* Cargos sin acceso a Contratos */
+.nok [data-a=reneg],.nok [data-a=lose],.nok [data-a=unlose],.nok [data-a=endRent],.nok [data-a=delK],.nok [data-a=editK],.nok [data-a=rev],.nok [data-a=revp],.nok [data-a=assign]{display:none}

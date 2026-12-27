@@ -10,6 +10,7 @@
 - screens.js: Panel, Caja, listas, finanças, configurações
 - admin.js: cobradores, lembretes, equipe, eventos, inicialização, dados de exemplo
 - fold.js: blocos recolhíveis (todas as telas menos o Panel)
+- lib/: bibliotecas de PDF e Excel, cópias sem alteração (carregadas antes dos demais)
 - style.css: tema Pierre, claro e escuro
 
 ## Decisões do dono
@@ -19,6 +20,8 @@
 - Valores com separador de milhar enquanto se digita.
 - Sem zoom e sem deslocamento lateral.
 - Tudo o que for retirado do app entra em ITENS-RETIRADOS.md, com o código para recolocar.
+- Ganância = interés e mora recebidos menos custos e contas pagas (função profitOf), igual no Panel, em Finanzas e no PDF.
+- Só cargos com acesso a Contratos podem editar, renegociar, reverter ou eliminar.
 
 ## Regras de trabalho
 - Antes de mudar qualquer coisa, ler CLAUDE.md, README.md e ITENS-RETIRADOS.md e resumir o que entendeu.

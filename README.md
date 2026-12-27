@@ -11,4 +11,6 @@ Para publicar no GitHub Pages: envie os arquivos para a raiz do repositório e a
 Este pacote não contém registros. Fora do Claude, o app salva tudo no `localStorage` do navegador
 (só naquele aparelho; limpar o navegador apaga os dados).
 Anexos de documentos só funcionam dentro do Claude.
-O PIN de usuários não protege os dados: antes de usar com clientes reais, é preciso login e banco de dados de verdade.
+O PIN de usuários só organiza o uso: não protege os dados de quem tem acesso ao aparelho. O respaldo contém os dados dos clientes e os PIN sem cifrar.
+Se a memória do navegador encher, a operação é cancelada por inteiro e o app avisa; nada é gravado pela metade.
+As bibliotecas de PDF (jsPDF 2.5.1) e Excel (SheetJS 0.18.5) ficam em `lib/`.

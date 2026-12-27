@@ -30,7 +30,7 @@ const open=(c,q)=>rnd(q.amt-(q.paid||0),c.cur);
 const isOpen=(c,q)=>c.status!=='lost'&&open(c,q)>0;
 function lateFee(c,q,at=today()){
  const o=open(c,q),days=diff(at,q.due);if(o<=0||days<=0)return 0;
- const from=q.lateFrom&&q.lateFrom>q.due?q.lateFrom:q.due,dd=Math.max(0,diff(at,from));
+ if(!(days>0))return 0;const from=q.lateFrom&&q.lateFrom>q.due?q.lateFrom:q.due,dd=Math.max(0,diff(at,from));
  let v=o*(c.mora||0)/100*dd+(q.lateDue||0);if(c.fine&&!q.fined)v+=c.fine;return rnd(v,c.cur)}
 const daysLate=c=>Math.max(0,...c.inst.filter(q=>isOpen(c,q)).map(q=>diff(today(),q.due)));
 const stateOf=c=>c.status==='lost'?'lost':!c.inst.some(q=>open(c,q)>0)?'paid':daysLate(c)>0?'late':'ok';
